@@ -25,7 +25,7 @@ repos:
       - id: gitleaks
         name: Gitleaks - Secret Detection
         description: Scan for secrets using Gitleaks
-        language_version: "go1.27.4"
+        language_version: "go1.27.5"
   - repo: https://github.com/rhysd/actionlint
     rev: 914e7df21a07ef503a81201c76d2b11c789d3fca # frozen: v1.7.12
     hooks:
@@ -68,7 +68,7 @@ repos:
         name: Verify Actions Lockfile Coverage
         language: golang
         entry: gh-actions-lock --verify-local
-        language_version: "go1.27.4"
+        language_version: "go1.27.5"
         additional_dependencies:
           - github.com/github/gh-actions-lock/cmd/gh-actions-lock@v0.5.1
         files: '^\.github/workflows/(.*\.ya?ml|actions\.lock)$|(^|/)action\.ya?ml$'
